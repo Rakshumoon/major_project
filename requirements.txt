@@ -1,0 +1,10 @@
+flask
+flask-cors
+tensorflow
+torch
+transformers
+opencv-python
+fer
+librosa
+numpy
+pandas
